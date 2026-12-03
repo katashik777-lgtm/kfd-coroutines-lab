@@ -74,8 +74,8 @@ The following interleaving leads to the error:
 - `RACE-PROOF: 0/100 runs failed on fixed/`
 
 Workflow в GitHub Actions:
-- `ci`: _ссылка будет добавлена после запуска_
-- `race-proof`: _ссылка будет добавлена после запуска_
+- `ci`: https://github.com/katashik777-lgtm/kfd-coroutines-lab/actions/runs/47052819670
+- `race-proof`: https://github.com/katashik777-lgtm/kfd-coroutines-lab/actions/runs/47052870122
 
 ### 4. Замеры
 
